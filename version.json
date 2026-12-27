@@ -1,6 +1,6 @@
 {
-  "codigo": 1,
-  "version": "1.0",
-  "notas": "Primera versión para Android.",
-  "sha256": "b21e789abb5be008e7c1f68a659fad2903a65426fb856da7dbf723b47e568338"
+  "codigo": 2,
+  "version": "1.1",
+  "notas": "Ícono ajustado para que no se corte.",
+  "sha256": "04990cba17b03d0fb1bf8fda81b1b8cfba270f223ea22d045bf838a7519d4597"
 }
